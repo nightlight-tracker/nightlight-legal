@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cookies &amp; Local Storage — Nightlight</title>
+<meta name="description" content="Nightlight cookies and local storage inventory (UK PECR): strictly necessary storage only, zero advertising/analytics cookies currently, opt-in consent before any future ad cookies.">
+<style>
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;max-width:760px;margin:0 auto;padding:40px 20px 56px;color:#1c1c22;line-height:1.6;background:#fff}
+  h1{font-size:26px;margin:0 0 8px}h2{font-size:18px;margin:28px 0 8px}p,li{font-size:15px}
+  a{color:#9a6a00}a:focus-visible{outline:3px solid #f5b301;outline-offset:2px}
+  table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}
+  th,td{border-bottom:1px solid #ddd;text-align:left;vertical-align:top;padding:8px 6px}
+  footer{border-top:1px solid #ddd;margin-top:40px;padding-top:16px;font-size:13px;color:#666}
+  footer a{margin-right:14px}
+  @media (prefers-color-scheme:dark){body{background:#14141c;color:#eee}th,td{border-color:#333}footer{border-color:#333;color:#999}}
+</style>
+</head>
+<body>
+<p><a href="#main-content" style="position:absolute;left:-9999px">Skip to main content</a></p>
+<main id="main-content">
+<p><a href="index.html">← Nightlight Legal home</a></p>
+<h1>Cookies &amp; Local Storage</h1>
+<p><strong>Last updated: 29 December 2026</strong></p>
+<p>Nightlight currently sets <strong>zero advertising cookies, zero analytics cookies, and zero cross-site tracking cookies</strong>. Under the UK Privacy and Electronic Communications Regulations (PECR Regulation 6(4)), we only use storage strictly necessary to keep you signed in, make offline 3am logging work, protect against CSRF, and remember your settings — so we do not show a disruptive cookie banner. If optional advertising is ever activated, non-essential ad cookies will remain <strong>off by default</strong> until you tap “Allow ads”, with an equally prominent Reject option (see Privacy Policy §5).</p>
+
+<h2>1. No tracking or advertising cookies today</h2>
+<ul>
+  <li><strong>Analytics &amp; advertising SDKs:</strong> None currently. There is no Google Analytics, Firebase Analytics, Meta Pixel, Crashlytics, Sentry, or ad network in Nightlight builds today.</li>
+  <li><strong>Future ads:</strong> if ads go live, ad cookies/scripts will only load after your explicit opt-in consent, never for Reject choices or ad-free subscribers, and never using your family logs.</li>
+  <li><strong>This legal website (GitHub Pages)</strong> sets no cookies itself; GitHub may log standard request metadata under its own policy.</li>
+</ul>
+
+<h2>2. Complete inventory of strictly necessary device storage</h2>
+<table>
+<tr><th>Storage mechanism &amp; key</th><th>Purpose</th><th>Classification &amp; retention</th></tr>
+<tr><td>IndexedDB: <code>firebaseLocalStorageDb</code> (hosted mode)</td><td>Keeps you signed in across reloads and offline restarts</td><td>Strictly necessary · Cleared on sign-out/deletion</td></tr>
+<tr><td>IndexedDB: <code>firestore/[DEFAULT]/…</code> (hosted mode)</td><td>Firestore offline cache so timeline/profile load instantly offline</td><td>Strictly necessary · Updated in use; cleared with site data</td></tr>
+<tr><td>HTTP Cookie: <code>nl_pg_session</code> (self-hosted mode)</td><td><code>HttpOnly</code>, <code>SameSite=Lax</code>, <code>Path=/api/pg</code> session cookie keeping browser sign-in working; plus <code>X-Nightlight-CSRF</code> header protection</td><td>Strictly necessary · Cleared on sign-out/expiry/deletion</td></tr>
+<tr><td><code>localStorage</code>: <code>nightlight_offline_outbox_v1</code>, <code>nightlight_session_cache_v1</code></td><td>Offline log queue (no duplicates) and active workspace cache</td><td>Strictly necessary · Reconciled on sync; cleared on sign-out</td></tr>
+<tr><td><code>localStorage</code>: <code>nightlight_theme_v1</code> (+ per-user key)</td><td>Remembers Dark/Light/System appearance before first paint (no 3am white flash)</td><td>Strictly necessary (preference) · Until cleared</td></tr>
+<tr><td><code>localStorage</code>: UI preference keys (<code>nightlight_open_sections_v2</code>, <code>nightlight_prep_bottle_ml_v1</code>, <code>nightlight_sleep_tile_mode_v1</code>, <code>nightlight_post_feed_*</code>, <code>nightlight_upright_timer_v1</code>, <code>nightlight_night_shift_recap_v1</code>, <code>nightlight_walkthrough_done_v1:*</code>, <code>nightlight_seen_milestones_v1:*</code>, <code>nightlight_pwa_install_dismissed_v1</code>)</td><td>Collapsed sections, last bottle volume, timers, walkthrough/milestone flags, install prompt dismissal</td><td>Strictly necessary (UI state) · Until cleared</td></tr>
+<tr><td><code>localStorage</code>: <code>nightlight_device_suffix_v1</code>, <code>nightlight_partner_push_queue_v1</code>, <code>nightlight_reminder_dedupe_*</code></td><td>Random per-device ID for opted-in push, offline partner-alert retry queue, duplicate-reminder prevention</td><td>Strictly necessary (opted-in notifications) · Until cleared/disabled</td></tr>
+<tr><td><code>localStorage</code>: <code>nightlight.adConsent.v1.&lt;account&gt;</code> (only if monetisation UI enabled)</td><td>Remembers your Allow/Reject ads choice per account. Defaults to undecided; if saving fails, ads stay disabled for the session</td><td>Strictly necessary for consent choice · Until cleared/changed</td></tr>
+<tr><td><code>localStorage/sessionStorage</code>: <code>nightlight_pending_invite_v1</code></td><td>Preserves partner invite code across sign-in</td><td>Strictly necessary · Cleared once joined/dismissed</td></tr>
+<tr><td><code>sessionStorage</code>: <code>nightlight_legal_sw_reloaded</code></td><td>Prevents reload loop on Service Worker upgrade on legal pages</td><td>Strictly necessary · Cleared when tab closes</td></tr>
+<tr><td>Service Worker Cache Storage: <code>workbox-precache-*</code>, <code>google-fonts-cache</code>, <code>gstatic-fonts-cache</code></td><td>Caches app code, icons, fonts so Nightlight launches offline</td><td>Strictly necessary (PWA shell) · Managed automatically</td></tr>
+</table>
+<p>Note on Google Sign-In: Google’s own sign-in popup/redirect operates on accounts.google.com under Google’s cookie policy. Nightlight itself does not read or set Google ad cookies.</p>
+
+<h2>3. How to clear or control cookies &amp; browser storage</h2>
+<p>You can clear Nightlight’s session cookie, local storage, IndexedDB, and Service Worker caches at any time through your browser’s Site Settings → Clear site data (or by uninstalling the Android app). Make sure any offline logs have synced before clearing site data so unsynced entries are not lost. To withdraw ad consent (once ads exist), use Settings → Advertising preferences → Reject ads — no need to clear site data.</p>
+<p>Questions about cookies or storage? Contact <a href="mailto:moinul814@gmail.com">moinul814@gmail.com</a> or see <a href="support.html">Support</a>.</p>
+</main>
+<footer>
+  <nav aria-label="Legal and compliance"><a href="privacy-policy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="support.html">Support</a><a href="cookies.html">Cookies &amp; Storage</a><a href="accessibility.html">Accessibility</a><a href="delete-account.html">Delete Account</a></nav>
+  <p>Nightlight — Free UK baby tracker · Last updated: 29 December 2026 · Contact: <a href="mailto:moinul814@gmail.com">moinul814@gmail.com</a></p>
+</footer>
+</body>
+</html>
