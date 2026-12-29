@@ -13,7 +13,7 @@ self-hosted PostgreSQL/Docker) they open. Published free via GitHub Pages.
 | Home | `index.html` | Hub + free-core / no-paywall / ads summary |
 | Privacy Policy | `privacy-policy.html` | UK GDPR + DUAA 2025, subprocessors, security, breach, ads §5, complaints §10, children §11 |
 | Terms of Use | `terms.html` | Free core, ads, £0.99/month ad-free, UK DMCC Act 2024 cooling-off/reminders/refunds (§2) |
-| Support | `support.html` | Contact `moinul814@gmail.com`, subscription/refunds help, s.164A complaints |
+| Support | `support.html` | Contact `nightlighttracker@gmail.com`, subscription/refunds help, s.164A complaints |
 | Cookies & Storage | `cookies.html` | Full UK PECR (DUAA 2025) inventory + NPA vs cookieless Limited Ads rules |
 | Accessibility | `accessibility.html` | WCAG 2.2 AA statement + 5-working-day response target |
 | Delete Account | `delete-account.html` | Immediate in-app / 7-day email deletion, cascades, localStorage & USB backup notes |

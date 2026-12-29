@@ -27,7 +27,7 @@
 <p><strong>Free core tracking, no paywall:</strong> every tracking, care, insights, sync, export, and MCP feature is free forever. No feature is locked behind a subscription. No advertising SDK or billing system is active in current builds.</p>
 
 <h2 id="controller">1. Who we are (Data Controller)</h2>
-<p>Nightlight is operated in the UK as a free personal baby-tracking service (“Nightlight”, “we”, “us”). Privacy, data-rights, complaints, and support contact: <a href="mailto:moinul814@gmail.com">moinul814@gmail.com</a>. We do not publish a private home address on this public page; if you need formal correspondence details to exercise a legal right, email us from your account email. See also our <a href="support.html">Support page</a>.</p>
+<p>Nightlight is operated in the UK as a free personal baby-tracking service (“Nightlight”, “we”, “us”). Privacy, data-rights, complaints, and support contact: <a href="mailto:nightlighttracker@gmail.com">nightlighttracker@gmail.com</a>. We do not publish a private home address on this public page; if you need formal correspondence details to exercise a legal right, email us from your account email. See also our <a href="support.html">Support page</a>.</p>
 
 <h2 id="collected">2. What data Nightlight collects</h2>
 <ul>
@@ -97,7 +97,7 @@
 <p><strong>Security measures:</strong> HTTPS/TLS encrypts all traffic in transit. Family workspaces are strictly isolated (Firestore Security Rules in hosted mode; membership checks returning HTTP 404 to non-members in self-hosted mode). Self-hosted mode uses salted <code>scrypt</code> password hashing (never plain text), <code>HttpOnly</code> / <code>SameSite=Lax</code> / <code>Secure</code> (on public HTTPS) cookies, CSRF header + <code>Origin</code> + <code>Sec-Fetch-Site</code> checks, strict Content Security Policy (CSP), rate limiting, a read-only app container, and strict admin separation (<code>ADMIN_EMAILS</code> sees aggregate counts only; <code>ADMIN_SUPPORT_EMAILS</code> handles support tickets only — neither grants access to baby logs). Backups in self-hosted mode are AES-256 GPG-encrypted (plus LUKS2 whole-device encryption on the nightly Venue USB backup stick). Note: HSTS is applied once deployed on a public HTTPS domain.</p>
 <p><strong>International data transfers:</strong> Global providers (Google, Microsoft, GitHub, browser push relays) may process data in the UK, EEA, or United States. Where personal data is transferred outside the UK, those providers rely on UK GDPR safeguards including UK adequacy regulations (such as the UK Extension to the EU–US Data Privacy Framework where certified) and the UK International Data Transfer Addendum (IDTA) / Standard Contractual Clauses (SCCs).</p>
 <p><strong>Personal data breaches (UK GDPR Articles 33–34):</strong> If a personal data breach is likely to risk individuals’ rights and freedoms, we will notify the ICO without undue delay and where feasible within <strong>72 hours</strong> of becoming aware. If a breach is likely to result in a <strong>high risk</strong> to you or your child, we will also notify affected users directly without undue delay.</p>
-<p><strong>Reporting a security issue:</strong> please email <a href="mailto:moinul814@gmail.com">moinul814@gmail.com</a> promptly if you find a vulnerability. Never probe other families’ workspaces or access real user data.</p>
+<p><strong>Reporting a security issue:</strong> please email <a href="mailto:nightlighttracker@gmail.com">nightlighttracker@gmail.com</a> promptly if you find a vulnerability. Never probe other families’ workspaces or access real user data.</p>
 <p><strong>Legacy pre-removal records (hosted mode):</strong> read-only historical daily counters (<code>aiUsageDaily</code>) from an earlier version may remain; new writes are permanently blocked, they are never shared, and account deletion removes them.</p>
 
 <h2 id="mcp">8. Optional external assistants via MCP</h2>
@@ -112,13 +112,13 @@
   <li><strong>Rectification:</strong> edit your profile or any logged entry in the app anytime.</li>
   <li><strong>Erasure:</strong> delete individual entries anytime, delete your account in Settings (transfer or permanently delete owned workspaces), or email us.</li>
   <li><strong>Withdraw consent:</strong> turn off notifications, revoke MCP assistants, or switch to “Reject personalised ads” in Settings (rejecting personalised ads switches free accounts to generic contextual ads — it never locks core tracking and never removes ads).</li>
-  <li><strong>Restrict or object:</strong> email <a href="mailto:moinul814@gmail.com">moinul814@gmail.com</a>. We respond to UK GDPR rights requests within <strong>one calendar month</strong> (free of charge unless manifestly unfounded or excessive).</li>
+  <li><strong>Restrict or object:</strong> email <a href="mailto:nightlighttracker@gmail.com">nightlighttracker@gmail.com</a>. We respond to UK GDPR rights requests within <strong>one calendar month</strong> (free of charge unless manifestly unfounded or excessive).</li>
 </ul>
 
 <h2 id="complaints">10. Data protection complaints procedure (UK DPA 2018 s.164A)</h2>
 <p>Under the UK Data (Use and Access) Act 2025 (DPA 2018 s.164A, in force 19 June 2026), we provide a clear process for data protection complaints:</p>
 <ol>
-  <li><strong>How to complain:</strong> email <a href="mailto:moinul814@gmail.com">moinul814@gmail.com</a> from your account email with subject <strong>Nightlight Data Protection Complaint</strong> (or use Settings → Support &amp; Help in self-hosted mode). Never send passwords or card details.</li>
+  <li><strong>How to complain:</strong> email <a href="mailto:nightlighttracker@gmail.com">nightlighttracker@gmail.com</a> from your account email with subject <strong>Nightlight Data Protection Complaint</strong> (or use Settings → Support &amp; Help in self-hosted mode). Never send passwords or card details.</li>
   <li><strong>Acknowledgement:</strong> we will formally acknowledge receipt within <strong>30 days</strong> (and aim to reply sooner).</li>
   <li><strong>Investigation &amp; updates:</strong> we will look into your complaint proportionately and without undue delay, and keep you updated if anything takes extra time.</li>
   <li><strong>Outcome:</strong> we will write to you with our outcome and any steps taken without undue delay.</li>
@@ -127,12 +127,12 @@
 
 <h2 id="children-contact">11. Children’s data, adult caregivers (18+) &amp; contact</h2>
 <p>Nightlight is designed strictly for <strong>parents and adult caregivers aged 18 and over</strong>. It is not directed at children, does not allow child accounts, and is not intended to be accessed by children under the UK ICO Children’s Code (if features for under-18 parents are ever considered in future, a Children’s Code assessment would come first).</p>
-<p>Because babies and infants are child data subjects, only a parent or caregiver with <strong>parental responsibility</strong> (or explicit permission from someone with parental responsibility) may enter a child’s details. We never run profiling or personalised ads on baby logs or children’s data. If we learn that an account belongs to someone under 18, or that a child’s details were added without authority, email <a href="mailto:moinul814@gmail.com">moinul814@gmail.com</a> and we will investigate promptly and remove or restrict the data as appropriate.</p>
-<p>Questions about this policy or your UK GDPR rights? Contact <a href="mailto:moinul814@gmail.com">moinul814@gmail.com</a> or visit our <a href="support.html">Support page</a>.</p>
+<p>Because babies and infants are child data subjects, only a parent or caregiver with <strong>parental responsibility</strong> (or explicit permission from someone with parental responsibility) may enter a child’s details. We never run profiling or personalised ads on baby logs or children’s data. If we learn that an account belongs to someone under 18, or that a child’s details were added without authority, email <a href="mailto:nightlighttracker@gmail.com">nightlighttracker@gmail.com</a> and we will investigate promptly and remove or restrict the data as appropriate.</p>
+<p>Questions about this policy or your UK GDPR rights? Contact <a href="mailto:nightlighttracker@gmail.com">nightlighttracker@gmail.com</a> or visit our <a href="support.html">Support page</a>.</p>
 </main>
 <footer>
   <nav aria-label="Legal and compliance"><a href="privacy-policy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="support.html">Support</a><a href="cookies.html">Cookies &amp; Storage</a><a href="accessibility.html">Accessibility</a><a href="delete-account.html">Delete Account</a></nav>
-  <p>Nightlight — Free UK baby tracker · Last updated: 29 December 2026 · Contact: <a href="mailto:moinul814@gmail.com">moinul814@gmail.com</a></p>
+  <p>Nightlight — Free UK baby tracker · Last updated: 29 December 2026 · Contact: <a href="mailto:nightlighttracker@gmail.com">nightlighttracker@gmail.com</a></p>
 </footer>
 </body>
 </html>
