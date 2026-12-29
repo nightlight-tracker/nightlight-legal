@@ -6,7 +6,7 @@ privacy/terms/support URLs stay stable for Google Play, users, and reviewers
 regardless of which app deployment (hosted Firebase or self-hosted Docker)
 they open the app from. Published free via GitHub Pages (public repo).
 
-**Live:** https://moinulz.github.io/nightlight-legal/
+**Live:** https://nightlight-tracker.github.io/nightlight-legal/
 
 | Page | File | Purpose |
 | --- | --- | --- |
@@ -41,7 +41,7 @@ within a minute or two. Then mirror substantive changes in the app repo's
 
 ```bash
 for p in "" privacy-policy.html terms.html support.html cookies.html accessibility.html delete-account.html; do
-  curl -s -o /dev/null -w "%{http_code} https://moinulz.github.io/nightlight-legal/$p\n" "https://moinulz.github.io/nightlight-legal/$p"
+  curl -s -o /dev/null -w "%{http_code} https://nightlight-tracker.github.io/nightlight-legal/$p\n" "https://nightlight-tracker.github.io/nightlight-legal/$p"
 done
 ```
 
